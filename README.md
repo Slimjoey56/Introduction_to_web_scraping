@@ -21,7 +21,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-I applied these skills in [Books to Scrape](https://github.com/Slimjoey56/Completed-Codveda-Task-1---Web-Scraping), a scraper covering the whole 50-page catalogue, and in [SpaceX Launch Data Web Scraping](https://github.com/Slimjoey56/SpaceX-Launch-Data-Web-Scraping).
+I applied these skills in [Books to Scrape](https://github.com/Slimjoey56/codveda-books-web-scraping), a scraper covering the whole 50-page catalogue, and in [SpaceX Launch Data Web Scraping](https://github.com/Slimjoey56/spacex-falcon9-landing-prediction/tree/main/02-web-scraping).
 
 ## Author
 
